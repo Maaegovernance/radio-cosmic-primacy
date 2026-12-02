@@ -1,0 +1,9 @@
+Fonts bundled with Radio Cosmic Primacy (self-hosted; no CDN):
+
+- Cinzel (variable), by Natanael Gama — SIL Open Font License 1.1
+- Cormorant Garamond (variable, roman and italic), by Christian Thalmann — SIL Open Font License 1.1
+- IBM Plex Mono, by IBM — SIL Open Font License 1.1
+
+Local copies include the original TTF files and subset WOFF2 files.
+The published station embeds the subset WOFF2 files in fonts.css.
+The SIL Open Font License is available at: https://scripts.sil.org/OFL

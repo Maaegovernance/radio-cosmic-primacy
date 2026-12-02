@@ -1,36 +1,5 @@
 /* Radio Cosmic Primacy — local station stylesheet. No CDN. No build. */
-
-@font-face {
-  font-family: "Cinzel";
-  src: url("fonts/Cinzel-Variable.ttf") format("truetype");
-  font-weight: 400 900;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Cormorant Garamond";
-  src: url("fonts/CormorantGaramond-Variable.ttf") format("truetype");
-  font-weight: 300 700;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Cormorant Garamond";
-  src: url("fonts/CormorantGaramond-Italic-Variable.ttf") format("truetype");
-  font-weight: 300 700;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "IBM Plex Mono";
-  src: url("fonts/IBMPlexMono-Regular.ttf") format("truetype");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
+@import url("fonts/fonts.css");
 
 :root {
   --ink: #07060b;
