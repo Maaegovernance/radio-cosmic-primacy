@@ -1,0 +1,110 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The Golden Sigil">
+  <title>The Golden Sigil</title>
+  <defs>
+    <linearGradient id="file-bronze" x1="18%" y1="8%" x2="86%" y2="92%">
+      <stop offset="0%" stop-color="#f0e2b0"/>
+      <stop offset="38%" stop-color="#d4b56a"/>
+      <stop offset="72%" stop-color="#a9844a"/>
+      <stop offset="100%" stop-color="#5a421f"/>
+    </linearGradient>
+    <radialGradient id="file-ember" cx="50%" cy="46%" r="22%">
+      <stop offset="0%" stop-color="#f4e6b8" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#c9a45c" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#c9a45c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="file-dim" cx="50%" cy="50%" r="50%">
+      <stop offset="60%" stop-color="#07060b" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#07060b" stop-opacity="0.55"/>
+    </radialGradient>
+  </defs>
+  <circle cx="100" cy="100" r="99" fill="#07060b"/>
+  <circle cx="100" cy="100" r="96" fill="none" stroke="url(#file-bronze)" stroke-width="0.6" opacity="0.5"/>
+  <line x1="100.00" y1="12.00" x2="100.00" y2="6.00" stroke="url(#file-bronze)" stroke-width="1.15" stroke-linecap="square"/>
+      <line x1="107.84" y1="10.34" x2="108.19" y2="6.36" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="115.63" y1="11.37" x2="116.32" y2="7.43" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="122.26" y1="16.93" x2="124.33" y2="9.20" stroke="url(#file-bronze)" stroke-width="0.7" stroke-linecap="square"/>
+      <line x1="130.78" y1="15.43" x2="132.15" y2="11.67" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="138.04" y1="18.43" x2="139.73" y2="14.81" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="144.00" y1="23.79" x2="147.00" y2="18.59" stroke="url(#file-bronze)" stroke-width="1.15" stroke-linecap="square"/>
+      <line x1="151.62" y1="26.28" x2="153.92" y2="23.00" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="157.85" y1="31.06" x2="160.42" y2="27.99" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="160.81" y1="39.19" x2="166.47" y2="33.53" stroke="url(#file-bronze)" stroke-width="0.7" stroke-linecap="square"/>
+      <line x1="168.94" y1="42.15" x2="172.01" y2="39.58" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="173.72" y1="48.38" x2="177.00" y2="46.08" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="176.21" y1="56.00" x2="181.41" y2="53.00" stroke="url(#file-bronze)" stroke-width="1.15" stroke-linecap="square"/>
+      <line x1="181.57" y1="61.96" x2="185.19" y2="60.27" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="184.57" y1="69.22" x2="188.33" y2="67.85" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="183.07" y1="77.74" x2="190.80" y2="75.67" stroke="url(#file-bronze)" stroke-width="0.7" stroke-linecap="square"/>
+      <line x1="188.63" y1="84.37" x2="192.57" y2="83.68" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="189.66" y1="92.16" x2="193.64" y2="91.81" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="188.00" y1="100.00" x2="194.00" y2="100.00" stroke="url(#file-bronze)" stroke-width="1.15" stroke-linecap="square"/>
+      <line x1="189.66" y1="107.84" x2="193.64" y2="108.19" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="188.63" y1="115.63" x2="192.57" y2="116.32" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="183.07" y1="122.26" x2="190.80" y2="124.33" stroke="url(#file-bronze)" stroke-width="0.7" stroke-linecap="square"/>
+      <line x1="184.57" y1="130.78" x2="188.33" y2="132.15" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="181.57" y1="138.04" x2="185.19" y2="139.73" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="176.21" y1="144.00" x2="181.41" y2="147.00" stroke="url(#file-bronze)" stroke-width="1.15" stroke-linecap="square"/>
+      <line x1="173.72" y1="151.62" x2="177.00" y2="153.92" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="168.94" y1="157.85" x2="172.01" y2="160.42" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="160.81" y1="160.81" x2="166.47" y2="166.47" stroke="url(#file-bronze)" stroke-width="0.7" stroke-linecap="square"/>
+      <line x1="157.85" y1="168.94" x2="160.42" y2="172.01" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="151.62" y1="173.72" x2="153.92" y2="177.00" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="144.00" y1="176.21" x2="147.00" y2="181.41" stroke="url(#file-bronze)" stroke-width="1.15" stroke-linecap="square"/>
+      <line x1="138.04" y1="181.57" x2="139.73" y2="185.19" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="130.78" y1="184.57" x2="132.15" y2="188.33" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="122.26" y1="183.07" x2="124.33" y2="190.80" stroke="url(#file-bronze)" stroke-width="0.7" stroke-linecap="square"/>
+      <line x1="115.63" y1="188.63" x2="116.32" y2="192.57" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="107.84" y1="189.66" x2="108.19" y2="193.64" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="100.00" y1="188.00" x2="100.00" y2="194.00" stroke="url(#file-bronze)" stroke-width="1.15" stroke-linecap="square"/>
+      <line x1="92.16" y1="189.66" x2="91.81" y2="193.64" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="84.37" y1="188.63" x2="83.68" y2="192.57" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="77.74" y1="183.07" x2="75.67" y2="190.80" stroke="url(#file-bronze)" stroke-width="0.7" stroke-linecap="square"/>
+      <line x1="69.22" y1="184.57" x2="67.85" y2="188.33" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="61.96" y1="181.57" x2="60.27" y2="185.19" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="56.00" y1="176.21" x2="53.00" y2="181.41" stroke="url(#file-bronze)" stroke-width="1.15" stroke-linecap="square"/>
+      <line x1="48.38" y1="173.72" x2="46.08" y2="177.00" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="42.15" y1="168.94" x2="39.58" y2="172.01" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="39.19" y1="160.81" x2="33.53" y2="166.47" stroke="url(#file-bronze)" stroke-width="0.7" stroke-linecap="square"/>
+      <line x1="31.06" y1="157.85" x2="27.99" y2="160.42" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="26.28" y1="151.62" x2="23.00" y2="153.92" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="23.79" y1="144.00" x2="18.59" y2="147.00" stroke="url(#file-bronze)" stroke-width="1.15" stroke-linecap="square"/>
+      <line x1="18.43" y1="138.04" x2="14.81" y2="139.73" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="15.43" y1="130.78" x2="11.67" y2="132.15" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="16.93" y1="122.26" x2="9.20" y2="124.33" stroke="url(#file-bronze)" stroke-width="0.7" stroke-linecap="square"/>
+      <line x1="11.37" y1="115.63" x2="7.43" y2="116.32" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="10.34" y1="107.84" x2="6.36" y2="108.19" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="12.00" y1="100.00" x2="6.00" y2="100.00" stroke="url(#file-bronze)" stroke-width="1.15" stroke-linecap="square"/>
+      <line x1="10.34" y1="92.16" x2="6.36" y2="91.81" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="11.37" y1="84.37" x2="7.43" y2="83.68" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="16.93" y1="77.74" x2="9.20" y2="75.67" stroke="url(#file-bronze)" stroke-width="0.7" stroke-linecap="square"/>
+      <line x1="15.43" y1="69.22" x2="11.67" y2="67.85" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="18.43" y1="61.96" x2="14.81" y2="60.27" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="23.79" y1="56.00" x2="18.59" y2="53.00" stroke="url(#file-bronze)" stroke-width="1.15" stroke-linecap="square"/>
+      <line x1="26.28" y1="48.38" x2="23.00" y2="46.08" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="31.06" y1="42.15" x2="27.99" y2="39.58" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="39.19" y1="39.19" x2="33.53" y2="33.53" stroke="url(#file-bronze)" stroke-width="0.7" stroke-linecap="square"/>
+      <line x1="42.15" y1="31.06" x2="39.58" y2="27.99" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="48.38" y1="26.28" x2="46.08" y2="23.00" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="56.00" y1="23.79" x2="53.00" y2="18.59" stroke="url(#file-bronze)" stroke-width="1.15" stroke-linecap="square"/>
+      <line x1="61.96" y1="18.43" x2="60.27" y2="14.81" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="69.22" y1="15.43" x2="67.85" y2="11.67" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="77.74" y1="16.93" x2="75.67" y2="9.20" stroke="url(#file-bronze)" stroke-width="0.7" stroke-linecap="square"/>
+      <line x1="84.37" y1="11.37" x2="83.68" y2="7.43" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+      <line x1="92.16" y1="10.34" x2="91.81" y2="6.36" stroke="url(#file-bronze)" stroke-width="0.4" stroke-linecap="square"/>
+  <circle cx="100" cy="100" r="84.5" fill="none" stroke="url(#file-bronze)" stroke-width="1.35"/>
+  <circle cx="100" cy="100" r="80" fill="none" stroke="url(#file-bronze)" stroke-width="0.4" opacity="0.65"/>
+  <rect x="47.5" y="47.5" width="105" height="105" fill="none" stroke="url(#file-bronze)" stroke-width="0.55" transform="rotate(45 100 100)" opacity="0.7"/>
+  <polygon points="100.00,18.80 102.26,22.82 97.74,22.82" fill="url(#file-bronze)"/>
+      <polygon points="181.20,100.00 177.18,102.26 177.18,97.74" fill="url(#file-bronze)"/>
+      <polygon points="100.00,181.20 97.74,177.18 102.26,177.18" fill="url(#file-bronze)"/>
+      <polygon points="18.80,100.00 22.82,97.74 22.82,102.26" fill="url(#file-bronze)"/>
+  <circle cx="100" cy="100" r="54" fill="none" stroke="url(#file-bronze)" stroke-width="1.05"/>
+  <circle cx="100" cy="100" r="48.5" fill="none" stroke="url(#file-bronze)" stroke-width="0.4" opacity="0.6"/>
+  <line x1="100" y1="54" x2="100" y2="46" stroke="url(#file-bronze)" stroke-width="1.1"/>
+  <line x1="100" y1="146" x2="100" y2="154" stroke="url(#file-bronze)" stroke-width="1.1"/>
+  <line x1="54" y1="100" x2="46" y2="100" stroke="url(#file-bronze)" stroke-width="1.1"/>
+  <line x1="146" y1="100" x2="154" y2="100" stroke="url(#file-bronze)" stroke-width="1.1"/>
+  <circle cx="100" cy="100" r="28" fill="url(#file-ember)"/>
+  <path d="M91.2,90.5 A8.8,8.8 0 1 1 108.8,90.5 L105.4,118.2 Q100,124.5 94.6,118.2 Z" fill="#07060b" stroke="url(#file-bronze)" stroke-width="1.45" stroke-linejoin="round"/>
+  <circle cx="100" cy="100" r="99" fill="url(#file-dim)"/>
+</svg>
