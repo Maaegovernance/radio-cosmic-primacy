@@ -819,3 +819,28 @@ p { margin: 0 0 1rem; }
 .nowrap { white-space: nowrap; }
 
 .lede-follow { margin-top: 1.4rem; }
+
+
+/* About / On Air / archive */
+.mirrored-stamp {
+  margin: 0.85rem 0 0;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.law-line {
+  font-family: var(--header);
+  font-style: normal;
+  letter-spacing: 0.18em;
+  text-transform: lowercase;
+  font-size: 1.02rem;
+  color: var(--gold);
+}
+
+.nav { row-gap: 0.35rem; }
+
+.law-line { margin-top: 1.8rem; }
+.about-copy { margin-top: 2rem; }
